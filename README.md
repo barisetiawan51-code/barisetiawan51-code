@@ -6,8 +6,6 @@ Informatics Engineering graduate from Universitas Muhammadiyah Purwokerto with a
 
 I enjoy developing practical technology solutions, building data-driven applications, and integrating intelligent systems into modern web applications.
 
-[Portfolio](https://imambarisetiawan.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/barisetiawan51/) · [GitHub](https://github.com/barisetiawan51-code)
-
 ---
 
 ## About Me
