@@ -6,8 +6,6 @@ Informatics Engineering graduate from Universitas Muhammadiyah Purwokerto with a
 
 I enjoy developing practical technology solutions, building data-driven applications, and integrating intelligent systems into modern web applications.
 
----
-
 ## About Me
 
 - Bachelor's Degree in Informatics Engineering — Universitas Muhammadiyah Purwokerto.
